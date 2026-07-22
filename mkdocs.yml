@@ -1,0 +1,72 @@
+site_name: Pixiray Docs
+site_description: Documentation & knowledge base for Pixiray
+site_url: https://docs.pixiray.ninja/
+repo_url: https://github.com/pixiray-ai/docs
+repo_name: pixiray-ai/docs
+edit_uri: edit/main/docs/
+copyright: © Pixiray
+
+theme:
+  name: material
+  language: en
+  icon:
+    repo: fontawesome/brands/github
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.top
+    - navigation.instant
+    - navigation.footer
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+    - content.action.edit
+    - toc.follow
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/weather-night
+        name: Switch to dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/weather-sunny
+        name: Switch to light mode
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.inlinehilite
+  - pymdownx.superfences
+  - pymdownx.snippets
+  - pymdownx.details
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+
+plugins:
+  - search
+
+nav:
+  - Home: index.md
+  - Tooling:
+      - tooling/index.md
+      - Claude Code Statusline: tooling/claude-code-statusline.md
+  - Engineering:
+      - engineering/index.md
+      - Kubernetes / SignalR Ingress: engineering/kubernetes-signalr-ingress.md
+  - Knowledge:
+      - knowledge/index.md
